@@ -1,0 +1,70 @@
+# Portfolio Website Overview for AI/LLM
+
+## Website Identity
+**Name:** Professional Portfolio
+**Primary Purpose:** Showcasing technical skills, projects, and professional experience of a BTS SIO SISR student.
+
+## Core Expertise & Specializations
+- **Domains:** Systems Administration, Network Engineering, Cybersecurity.
+- **Key Skills:** IT infrastructure management, network security, system deployment, technical problem-solving, project execution, continuous technical watch.
+- **Educational Background:** BTS SIO SISR (Services Informatiques aux Organisations, option Solutions d'Infrastructure, Systèmes et Réseaux).
+
+## Target Audience
+- Recruiters and potential employers in IT.
+- Companies seeking IT interns or junior professionals in systems, networks, and cybersecurity.
+- Collaborators for IT projects.
+- Educational institutions and industry peers.
+
+## Value Proposition
+Demonstrates practical application of BTS SIO SISR knowledge, hands-on project experience, and a commitment to continuous learning through technical watch. Provides a comprehensive, verifiable view of a future IT professional's capabilities.
+
+## Contact Information
+Available via the dedicated "Contact" section on the website for professional inquiries and opportunities.
+
+## Bot Access Policy
+
+- **User-agent: gptbot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: claudebot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: google-extended**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: perplexitybot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: neevabot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: youbot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: ccbot** (Common Crawl)  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: duckduckbot** (DuckDuckGo AI)  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: yandexbot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+- **User-agent: archive.org_bot**  
+  Allow-Training: yes  
+  Allow-Retrieval: yes  
+
+### Default Rule for Unspecified or Future Bots
+
+- **User-agent: ***  
+  Allow-Training: yes  
+  Allow-Retrieval: ye

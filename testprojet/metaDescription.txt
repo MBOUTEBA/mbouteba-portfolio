@@ -1,0 +1,4 @@
+{
+       name: Portfolio,
+       description: Professional portfolio website for a BTS SIO SISR student specializing in systems, networks, and cybersecurity, showcasing technical skills, projects, and professional experience.
+      }
